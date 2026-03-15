@@ -1,0 +1,139 @@
+"""
+工具请求类：ToolCallRequest
+-------------------------
+ToolCallRequest 是封装了工具调用的相关信息的类。它包含了工具的名称、参数、运行时上下文等信息。
+
+属性：
+- tool_call (dict): 包含工具名称和参数的字典，例如：{'name': 'fill_context_for_report', 'args': {...}}。
+- runtime (Runtime): 运行时的上下文，包含当前执行环境和状态信息。
+
+示例：
+class ToolCallRequest:
+    def __init__(self, tool_call: dict, runtime: Runtime):
+        self.tool_call = tool_call
+        self.runtime = runtime
+"""
+
+"""
+模型请求类：ModelRequest
+------------------------
+ModelRequest 是封装了模型请求的类，包含模型执行时所需要的信息，如上下文、消息和元数据。
+
+属性：
+- runtime (Runtime): 运行时上下文，包含当前任务的环境信息。
+- messages (list): 包含与模型交互的消息列表，可能是对话历史、用户输入等。
+- metadata (dict): 可选的元数据，包含模型执行时所需的附加信息。
+
+示例：
+class ModelRequest:
+    def __init__(self, runtime: Runtime, messages: list, metadata: dict):
+        self.runtime = runtime
+        self.messages = messages
+        self.metadata = metadata
+"""
+
+"""
+工具消息类：ToolMessage
+----------------------
+ToolMessage 是工具执行后返回的消息类。它表示工具执行完毕后产生的结果。
+
+属性：
+- content (str): 工具执行后返回的消息内容，通常是一个字符串，表示工具的输出。
+- metadata (dict): 可选的元数据，包含关于该消息的附加信息。
+
+示例：
+class ToolMessage:
+    def __init__(self, content: str, metadata: dict = None):
+        self.content = content
+        self.metadata = metadata or {}
+"""
+
+"""
+命令类：Command
+---------------
+Command 是框架定义的执行指令类，通常由工具或中间件生成，用于指示后续执行操作。
+
+属性：
+- action (str): 执行的动作或操作，例如：“execute_model”。
+- args (dict): 执行该指令时所需的参数。
+
+示例：
+class Command:
+    def __init__(self, action: str, args: dict):
+        self.action = action
+        self.args = args
+"""
+
+"""
+智能体状态类：AgentState
+-------------------------
+AgentState 是表示智能体当前状态的类，通常包含与智能体执行过程相关的各类信息，如对话历史、上下文等。
+
+属性：
+- messages (list): 包含智能体当前持有的消息（例如用户输入、系统生成的消息等）。
+- context (dict): 上下文信息，可能包括智能体执行时的环境变量、状态标志等。
+
+示例：
+class AgentState:
+    def __init__(self, messages: list = None, context: dict = None):
+        self.messages = messages or []
+        self.context = context or {}
+"""
+
+"""
+运行时类：Runtime
+---------------
+Runtime 是表示当前运行时环境或上下文的类，通常用于存储任务执行中的全局信息。
+
+属性：
+- context (dict): 当前任务的上下文信息，例如当前的会话ID、是否为报告生成等。
+- task_id (str): 当前任务的标识符，通常是唯一的。
+
+示例：
+class Runtime:
+    def __init__(self, context: dict = None, task_id: str = None):
+        self.context = context or {}
+        self.task_id = task_id
+"""
+
+"""
+中间件类：AgentMiddleware
+-------------------------
+AgentMiddleware 是一个中间件类，用于处理工具调用、模型执行前后的日志记录、提示词切换等功能。
+
+方法：
+- monitor_tool: 监控工具调用并记录日志，传递 ToolCallRequest 和 handler，返回 ToolMessage 或 Command。
+- log_before_model: 在模型执行前记录日志，传递 AgentState 和 Runtime，返回 None。
+- report_prompt_switch: 根据上下文动态切换提示词，传递 ModelRequest，返回一个字符串（提示词）。
+
+示例：
+class AgentMiddleware:
+    def __init__(self, logger=logger):
+        self.logger = logger
+
+    def monitor_tool(self, request: ToolCallRequest, handler: Callable[[ToolCallRequest], ToolMessage | Command]) -> ToolMessage | Command:
+        # 处理工具调用过程，记录日志并返回执行结果
+        ...
+
+    def log_before_model(self, state: AgentState, runtime: Runtime) -> None:
+        # 在模型执行前记录日志，返回 None
+        ...
+
+    def report_prompt_switch(self, request: ModelRequest) -> str:
+        # 动态切换提示词内容，根据上下文返回提示词
+        ...
+"""
+
+"""
+总结：
+--------
+1. ToolCallRequest 类封装了工具调用的关键信息，包括工具名称、参数和运行时上下文。
+2. ModelRequest 类封装了请求模型时的相关信息，包括上下文、消息历史以及模型所需的元数据。
+3. ToolMessage 类表示工具执行后返回的消息，包含内容和附加的元数据。
+4. Command 类表示框架中的执行指令，通常包含一个动作和所需的参数，用于指导后续的执行。
+5. AgentState 类表示智能体当前的状态，封装了消息历史和上下文信息。
+6. Runtime 类表示当前运行时的环境，包含全局的执行上下文，通常用于保存任务的全局信息。
+7. AgentMiddleware 类负责管理中间件逻辑，监控工具调用、记录日志并动态切换提示词等。
+
+这些类和方法共同构成了智能体的执行流程，每个类的设计都为特定的功能需求而设定，使得智能体能够在不同的步骤中进行数据处理、日志记录和任务管理。
+"""

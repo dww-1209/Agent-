@@ -1,0 +1,1 @@
+chat_model_name = "qwen3-max-2026-01-23"

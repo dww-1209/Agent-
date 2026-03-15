@@ -1,0 +1,609 @@
+2026-03-15 09:22:21,209 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问.pdf加载失败：pdf_loader() missing 1 required positional argument: 'password'
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 69, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: pdf_loader() missing 1 required positional argument: 'password'
+2026-03-15 09:22:21,211 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问2.txt加载失败：Error loading f:\langchain-project\Agent_project\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\扫地机器人100问2.txt
+2026-03-15 09:22:21,213 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt加载失败：Error loading f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt
+2026-03-15 09:22:21,214 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\故障排除.txt加载失败：Error loading f:\langchain-project\Agent_project\data\故障排除.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\故障排除.txt
+2026-03-15 09:22:21,215 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\维护保养.txt加载失败：Error loading f:\langchain-project\Agent_project\data\维护保养.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\维护保养.txt
+2026-03-15 09:22:21,216 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\选购指南.txt加载失败：Error loading f:\langchain-project\Agent_project\data\选购指南.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\选购指南.txt
+2026-03-15 09:23:13,367 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问.pdf加载失败：pdf_loader() missing 1 required positional argument: 'password'
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 69, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: pdf_loader() missing 1 required positional argument: 'password'
+2026-03-15 09:23:13,369 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问2.txt加载失败：Error loading f:\langchain-project\Agent_project\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\扫地机器人100问2.txt
+2026-03-15 09:23:13,370 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt加载失败：Error loading f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt
+2026-03-15 09:23:13,372 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\故障排除.txt加载失败：Error loading f:\langchain-project\Agent_project\data\故障排除.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\故障排除.txt
+2026-03-15 09:23:13,372 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\维护保养.txt加载失败：Error loading f:\langchain-project\Agent_project\data\维护保养.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\维护保养.txt
+2026-03-15 09:23:13,374 - agent - ERROR -vector_store.py:102 -  [加载知识库]f:\langchain-project\Agent_project\data\选购指南.txt加载失败：Error loading f:\langchain-project\Agent_project\data\选购指南.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 86, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\选购指南.txt
+2026-03-15 09:23:40,956 - agent - ERROR -vector_store.py:99 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问.pdf加载失败：pdf_loader() missing 1 required positional argument: 'password'
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 83, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 66, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: pdf_loader() missing 1 required positional argument: 'password'
+2026-03-15 09:23:40,957 - agent - ERROR -vector_store.py:99 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问2.txt加载失败：Error loading f:\langchain-project\Agent_project\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 83, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 63, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\扫地机器人100问2.txt
+2026-03-15 09:23:40,958 - agent - ERROR -vector_store.py:99 -  [加载知识库]f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt加载失败：Error loading f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 83, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 63, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt
+2026-03-15 09:23:40,960 - agent - ERROR -vector_store.py:99 -  [加载知识库]f:\langchain-project\Agent_project\data\故障排除.txt加载失败：Error loading f:\langchain-project\Agent_project\data\故障排除.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 83, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 63, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\故障排除.txt
+2026-03-15 09:23:40,961 - agent - ERROR -vector_store.py:99 -  [加载知识库]f:\langchain-project\Agent_project\data\维护保养.txt加载失败：Error loading f:\langchain-project\Agent_project\data\维护保养.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 83, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 63, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\维护保养.txt
+2026-03-15 09:23:40,963 - agent - ERROR -vector_store.py:99 -  [加载知识库]f:\langchain-project\Agent_project\data\选购指南.txt加载失败：Error loading f:\langchain-project\Agent_project\data\选购指南.txt
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 83, in load_document
+    documents:list[Document] = get_file_documents(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 63, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "f:\langchain-project\Agent_project\utils\file_reader.py", line 49, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading f:\langchain-project\Agent_project\data\选购指南.txt
+2026-03-15 09:28:32,025 - agent - ERROR -vector_store.py:99 -  [加载知识库]f:\langchain-project\Agent_project\data\维护保养.txt加载失败：('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connectionpool.py", line 773, in urlopen
+    self._prepare_proxy(conn)
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connectionpool.py", line 1042, in _prepare_proxy
+    conn.connect()
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MECHREVO\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MECHREVO\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\ssl.py", line 1041, in _create
+    self.do_handshake()
+  File "C:\Users\MECHREVO\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\ssl.py", line 1319, in do_handshake
+    self._sslobj.do_handshake()
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "F:\langchain-project\.venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connectionpool.py", line 773, in urlopen
+    self._prepare_proxy(conn)
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connectionpool.py", line 1042, in _prepare_proxy
+    conn.connect()
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MECHREVO\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MECHREVO\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\ssl.py", line 1041, in _create
+    self.do_handshake()
+  File "C:\Users\MECHREVO\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\ssl.py", line 1319, in do_handshake
+    self._sslobj.do_handshake()
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "f:\langchain-project\Agent_project\rag\vector_store.py", line 93, in load_document
+    self.vector_store.add_documents(split_document)
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 155, in embed_documents
+    embeddings = embed_with_retry(
+                 ^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MECHREVO\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MECHREVO\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "F:\langchain-project\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 66, in _embed_with_retry
+    resp = embeddings.client.call(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\dashscope\embeddings\text_embedding.py", line 52, in call
+    return super().call(
+           ^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\dashscope\client\base_api.py", line 515, in call
+    return request.call()
+           ^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\dashscope\api_entities\http_request.py", line 143, in call
+    output = next(response)
+             ^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\dashscope\api_entities\http_request.py", line 501, in _handle_request
+    raise e
+  File "F:\langchain-project\.venv\Lib\site-packages\dashscope\api_entities\http_request.py", line 475, in _handle_request
+    response = session.post(
+               ^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\langchain-project\.venv\Lib\site-packages\requests\adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-03-15 09:29:18,331 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问.pdf内容已存在，跳过
+2026-03-15 09:29:18,331 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问2.txt内容已存在，跳过
+2026-03-15 09:29:18,331 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt内容已存在，跳过
+2026-03-15 09:29:18,332 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\故障排除.txt内容已存在，跳过
+2026-03-15 09:29:23,847 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\选购指南.txt内容已存在，跳过
+2026-03-15 09:50:00,283 - agent - ERROR -prompts_loader.py:28 -  [load_rag_prompt]解析RAG总结提示词出错，[Errno 2] No such file or directory: 'f:\\langchain-project\\Agent_project\\prompts/rag_summatize.txt'
+2026-03-15 09:51:08,949 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问.pdf内容已存在，跳过
+2026-03-15 09:51:08,949 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\扫地机器人100问2.txt内容已存在，跳过
+2026-03-15 09:51:08,950 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\扫拖一体机器人100问.txt内容已存在，跳过
+2026-03-15 09:51:08,950 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\故障排除.txt内容已存在，跳过
+2026-03-15 09:51:08,951 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\维护保养.txt内容已存在，跳过
+2026-03-15 09:51:08,951 - agent - INFO -vector_store.py:80 -  [加载知识库]f:\langchain-project\Agent_project\data\选购指南.txt内容已存在，跳过
+2026-03-15 16:30:05,526 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 16:30:05,526 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 扫地机器人在我所在的地区的气温下，如何保养
+2026-03-15 16:30:11,556 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：get_user_loaction
+2026-03-15 16:30:11,556 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{}
+2026-03-15 16:30:11,557 - agent - INFO -middleware.py:36 -  [tool monitor]工具get_user_loaction调用成功
+2026-03-15 16:30:11,558 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有3条消息。
+2026-03-15 16:30:11,558 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 北京
+2026-03-15 16:30:14,580 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：get_weather
+2026-03-15 16:30:14,580 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{'city': '北京'}
+2026-03-15 16:30:14,583 - agent - INFO -middleware.py:36 -  [tool monitor]工具get_weather调用成功
+2026-03-15 16:30:14,586 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有5条消息。
+2026-03-15 16:30:14,587 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 城市北京天气为晴天，气温27摄氏度，空气湿度50%，南风，最近6小时降雨概率极低
+2026-03-15 16:30:18,920 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：rag_summarize
+2026-03-15 16:30:18,920 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{'query': '扫地机器人在27摄氏度、50%湿度环境下如何保养'}
+2026-03-15 16:30:22,848 - agent - INFO -middleware.py:36 -  [tool monitor]工具rag_summarize调用成功
+2026-03-15 16:30:22,849 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有7条消息。
+2026-03-15 16:30:22,849 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 在27摄氏度、50%湿度环境下，扫地机器人应每日使用后用干软布擦拭机身外壳，去除灰尘和水渍；每次清扫完成后及时清理防撞条缝隙中的毛发和线头。该环境未在参考资料中被特别归类，因此按通用基础维护执行即可。
+2026-03-15 16:54:44,002 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 16:54:44,003 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 扫地机器人在我所在的地区的气温下，如何保养
+2026-03-15 16:54:46,874 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：get_user_loaction
+2026-03-15 16:54:46,875 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{}
+2026-03-15 16:54:46,876 - agent - INFO -middleware.py:36 -  [tool monitor]工具get_user_loaction调用成功
+2026-03-15 16:54:46,878 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有3条消息。
+2026-03-15 16:54:46,878 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 北京
+2026-03-15 16:54:49,593 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：get_weather
+2026-03-15 16:54:49,593 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{'city': '北京'}
+2026-03-15 16:54:49,594 - agent - INFO -middleware.py:36 -  [tool monitor]工具get_weather调用成功
+2026-03-15 16:54:49,595 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有5条消息。
+2026-03-15 16:54:49,595 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 城市北京天气为晴天，气温27摄氏度，空气湿度50%，南风，最近6小时降雨概率极低
+2026-03-15 16:54:52,314 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：rag_summarize
+2026-03-15 16:54:52,315 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{'query': '高温干燥环境下扫地机器人保养方法'}
+2026-03-15 16:54:56,098 - agent - INFO -middleware.py:36 -  [tool monitor]工具rag_summarize调用成功
+2026-03-15 16:54:56,101 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有7条消息。
+2026-03-15 16:54:56,101 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 高温干燥环境下，每次使用后应及时用干软布擦拭机身外壳，清理防撞条缝隙中的毛发和线头；每日检查边刷旋转是否卡顿，防止电机烧毁；若环境灰尘较多，需更频繁清理主刷、尘盒及轮组泥沙，避免配件磨损和灰尘结块。
+2026-03-15 17:41:43,045 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 17:41:43,046 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 你好
+2026-03-15 17:46:31,235 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 17:46:31,236 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 扫地机器人的作用
+2026-03-15 17:47:20,437 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 17:47:20,438 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 扫地机器人的作用
+2026-03-15 17:48:52,640 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 17:48:52,642 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 你是谁
+2026-03-15 17:49:26,351 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 17:49:26,352 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 你是谁
+2026-03-15 17:49:43,547 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 17:49:43,548 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 你是谁
+2026-03-15 17:52:00,879 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-15 17:52:00,879 - agent - DEBUG -middleware.py:55 -  [log_before_model]HumanMessage | 扫地机器人在我所在的地区的气温下，如何保养
+2026-03-15 17:52:03,901 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：get_user_loaction
+2026-03-15 17:52:03,902 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{}
+2026-03-15 17:52:03,903 - agent - INFO -middleware.py:36 -  [tool monitor]工具get_user_loaction调用成功
+2026-03-15 17:52:03,905 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有3条消息。
+2026-03-15 17:52:03,905 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 广州
+2026-03-15 17:52:07,627 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：get_weather
+2026-03-15 17:52:07,629 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{'city': '广州'}
+2026-03-15 17:52:07,630 - agent - INFO -middleware.py:36 -  [tool monitor]工具get_weather调用成功
+2026-03-15 17:52:07,632 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有5条消息。
+2026-03-15 17:52:07,632 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 城市广州天气为晴天，气温27摄氏度，空气湿度50%，南风，最近6小时降雨概率极低
+2026-03-15 17:52:10,214 - agent - INFO -middleware.py:30 -  [tool monitor]执行工具：rag_summarize
+2026-03-15 17:52:10,214 - agent - INFO -middleware.py:31 -  [tool monitor]传入参数：{'query': '高温高湿环境下扫地机器人保养方法'}
+2026-03-15 17:52:16,586 - agent - INFO -middleware.py:36 -  [tool monitor]工具rag_summarize调用成功
+2026-03-15 17:52:16,588 - agent - INFO -middleware.py:54 -  [log_before_model]即将调用模型，带有7条消息。
+2026-03-15 17:52:16,589 - agent - DEBUG -middleware.py:55 -  [log_before_model]ToolMessage | 高温高湿环境下，每次使用后应及时用干软布擦拭机身外壳和底部，去除水渍和灰尘，防止污渍硬化或积水残留；避免在潮湿区域（如卫生间）拖地，仅进行扫地作业；清理主刷、尘盒和拖布，确保无水分滞留，以防霉变或部件损坏。
